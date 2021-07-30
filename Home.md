@@ -29,25 +29,25 @@ JDK版本：JDK 1.8+
 
 - 首页
 
-![](doc/images/index.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/blob/master/doc/images/index.png)
 
 - 配置导航栏
 
-![](doc/images/config-01.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/blob/master/doc/images/config-01.png)
 
 - 配置列表页
 
-![](doc/images/config-02.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/blob/master/doc/images/config-02.png)
 
 #### 业务数据
 
 - 首页
 
-![](doc/images/admin-01.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/blob/master/doc/images/admin-01.png)
 
 - 业务
 
-![](doc/images/admin-02.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/blob/master/doc/images/admin-02.png)
 
 > 目录：输入项目根目录即可。
 
@@ -55,7 +55,7 @@ JDK版本：JDK 1.8+
 
 #### 核心模块图
 
-![](doc/images/modules.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/blob/master/doc/images/modules.png)
 
 #### plantUML 代码
 
