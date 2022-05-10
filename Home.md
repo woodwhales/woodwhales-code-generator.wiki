@@ -31,13 +31,13 @@ JDK版本：JDK 1.8+
 
 - 首页
 
-![](doc/images/index-02.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/raw/master/doc/images/index-02.png)
 
 ### 核心模块
 
 #### 核心模块图
 
-![](doc/images/modules.png)
+![](https://github.com/woodwhales/woodwhales-code-generator/raw/master/doc/images/modules.png)
 
 #### plantUML 代码
 
